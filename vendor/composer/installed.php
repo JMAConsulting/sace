@@ -3,7 +3,7 @@
         'name' => 'drupal/recommended-project',
         'pretty_version' => 'dev-main',
         'version' => 'dev-main',
-        'reference' => 'c6c5ef441a8e5d7e1aa89aea07629757b28964c6',
+        'reference' => 'd11c9a20fa443061b7745ab57a8515c4f1a1378a',
         'type' => 'project',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -964,7 +964,7 @@
         'drupal/recommended-project' => array(
             'pretty_version' => 'dev-main',
             'version' => 'dev-main',
-            'reference' => 'c6c5ef441a8e5d7e1aa89aea07629757b28964c6',
+            'reference' => 'd11c9a20fa443061b7745ab57a8515c4f1a1378a',
             'type' => 'project',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),
