@@ -202,8 +202,15 @@ class SettingsConfigHandler implements SettingsConfigHandlerInterface {
    */
   public function getDllVersion(): string {
     $library = $this->libraryDiscovery->getLibraryByName('core', 'ckeditor5');
+    // Core rebuilds can carry a "-drupal.N" suffix that has no CDN build.
+    $version = preg_replace('/-drupal\.\d+$/', '', $library['version']);
 
-    return $library['version'];
+    // Mapping for versions that do not match.
+    $mapping = [
+      '47.6.3' => '47.7.6',
+    ];
+
+    return $mapping[$version] ?? $version;
   }
 
   /**
