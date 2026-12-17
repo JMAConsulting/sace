@@ -150,6 +150,12 @@ class CiviCrmApi implements CiviCrmApiInterface {
 
     [, $id] = $field_name;
 
+    // Core fields such as "custom_group_id" also start with "custom_", but only
+    // "custom_<numeric ID>" refers to an actual custom field.
+    if (!ctype_digit($id)) {
+      return FALSE;
+    }
+
     try {
       $values = $this->get('CustomField', ['id' => $id, 'is_active' => 1]);
       $values = reset($values);
