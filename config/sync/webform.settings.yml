@@ -144,6 +144,11 @@ element:
   excluded_elements:
     password: password
     password_confirm: password_confirm
+text_format:
+  allowed_formats:
+    - webform_default
+    - html
+    - plain_text
 html_editor:
   disabled: false
   element_format: webform_default
